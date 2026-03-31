@@ -1,0 +1,93 @@
+   /* Menu dropdown styles */
+   .menu-dropdown {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-right: 15px;
+}
+
+/* Menu button styles */
+.menu-dropdown .btn {
+    background-color: #0d6dfe;
+    color: #fff;
+    border: none;
+}
+
+/* Menu dropdown icon styles */
+.menu-dropdown .btn i {
+    font-size: 1.5rem;
+}
+
+/* Menu dropdown menu styles */
+.menu-dropdown .dropdown-menu {
+    min-width: auto;
+}
+
+/* Menu dropdown item styles */
+.menu-dropdown .dropdown-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+/* Menu dropdown item icon styles */
+.menu-dropdown .dropdown-item i {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+
+
+/* Custom styles for the top bar */
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+    z-index: 1000; /* Ensure the top bar is above the sidebar */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Add a shadow */
+    
+}
+
+/* Logo styles */
+.company-logo {
+    margin-left: 20px;
+    margin-right: 20px ;
+    max-height: 100%;
+}
+
+/* Search bar styles */
+.search-bar {
+    flex: 1;
+    margin: 0 15px;
+}
+
+/* Profile dropdown styles */
+.profile-dropdown .dropdown-toggle {
+color: #fff;
+background-color: #0d6dfe;
+border: none;
+transition: transform 0.3s;
+}
+
+
+.profile-dropdown .dropdown-menu {
+    min-width: auto;
+}
+
+/* Profile image styles */
+.profile-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: margin-right 0.3s;
+}

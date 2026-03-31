@@ -1,0 +1,119 @@
+/*  profile page*/
+.square-tab {
+    display: inline-block;
+    width: 100px; /* Adjust as needed */
+    height: 100px; /* Adjust as needed */
+    text-align: center;
+    padding: 10px;
+    border-radius: 0;
+    margin: 10px;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent !important; /* Transparent background */
+    transition: background-color 0.3s ease; /* Smooth color transition */
+    color: #242424 !important; /* Blue text color */
+    border: none !important;
+}
+
+.square-tab div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.square-tab i {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: #0d6efd !important;
+}
+
+.square-tab span {
+    font-size: 12px;
+}
+
+.square-tab:hover {
+    background-color: #eef5ff !important; /* Grey background on hover */
+}
+
+.profile-image-container {
+    width: 100px; /* Set a fixed width */
+    height: 100px; /* Set a fixed height */
+    overflow: hidden; /* Hide any overflow */
+    border-radius: 50%; /* Make the container round */
+    margin: 0 auto; /* Center the container horizontally */
+    color: #ffffff; /* Profile color */
+    background-color: #ffffff; /* White background */
+    border: 1px solid #000000; /* Black border */
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5); /* Small black shadow */
+}
+
+.profile-image-container img {
+    width: 100%; /* Make the image fill the container */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 50%; /* Make the image round */
+}
+
+
+
+
+
+
+/* Buttons from bootstrap */
+.btn-bd-primary {
+    --bd-violet-bg: #712cf9;
+    --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+
+    --bs-btn-font-weight: 600;
+    --bs-btn-color: var(--bs-white);
+    --bs-btn-bg: var(--bd-violet-bg);
+    --bs-btn-border-color: var(--bd-violet-bg);
+    --bs-btn-hover-color: var(--bs-white);
+    --bs-btn-hover-bg: #6528e0;
+    --bs-btn-hover-border-color: #6528e0;
+    --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+    --bs-btn-active-color: var(--bs-btn-hover-color);
+    --bs-btn-active-bg: #5a23c8;
+    --bs-btn-active-border-color: #5a23c8;
+  }
+
+  .bd-mode-toggle {
+    z-index: 1500;
+  }
+
+  .bd-mode-toggle .dropdown-menu .active .bi {
+    display: block !important;
+  }
+
+  /* login page */
+.login-body {
+    background-color: #f8f9fa;
+}
+
+.login-container {
+    height: 100%;
+}
+
+.login-card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-card-body {
+    padding: 30px;
+}
+
+.login-form-control {
+    margin-bottom: 10px;
+}
+
+.login-btn {
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.logo {
+    max-width: 200px; /* Adjust as needed */
+}
+
